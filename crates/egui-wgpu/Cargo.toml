@@ -60,6 +60,8 @@ type-map.workspace = true
 web-time.workspace = true
 wgpu = { workspace = true, features = ["wgsl"] }
 
+pollster.workspace = true
+
 # Optional dependencies:
 
 winit = { workspace = true, optional = true, default-features = false }
